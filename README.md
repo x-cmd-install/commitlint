@@ -14,14 +14,14 @@ x install commitlint
 
 ## Code insight
 
-Total: **30,475** lines of code across **563** files in the top 5 languages.
+Total: **31,026** lines of code across **565** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 16,291 | 554 | 2,813 | 211 |
-| Yaml | 7,284 | 22 | 1,870 | 6 |
+| TypeScript | 16,659 | 555 | 2,868 | 211 |
+| Yaml | 7,306 | 30 | 1,870 | 6 |
 | Json | 5,077 | 0 | 0 | 182 |
-| JavaScript | 1,817 | 88 | 229 | 162 |
+| JavaScript | 1,978 | 102 | 253 | 164 |
 | Svg | 6 | 0 | 0 | 2 |
 
 ## OpenSSF Scorecard
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v21.2.4` (2026-10-18)
-- **Last commit**: 2026-11-26
+- **Latest**: `v21.3.0` (2026-11-28)
+- **Last commit**: 2026-11-28
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 192 · **Merged PRs**: 2895 · **Open PRs**: 17 · **Closed issues**: 661 · **Open issues**: 59 · **Commits**: 3642
+- **Releases**: 193 · **Merged PRs**: 2905 · **Open PRs**: 14 · **Closed issues**: 663 · **Open issues**: 57 · **Commits**: 3653
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 74 | 4 | 2 | 0 | 71 |
-| last60d | 2026-09-29 | 1 | 123 | 10 | 2 | 0 | 120 |
-| 90d | 2026-08-30 | 2 | 162 | 10 | 2 | 1 | 160 |
-| last180d | 2026-06-01 | 6 | 326 | 13 | 7 | 3 | 329 |
-| 360d | 2025-12-03 | 21 | 508 | 17 | 24 | 5 | 530 |
-| last720d | 2024-12-08 | 30 | 804 | 17 | 68 | 6 | 842 |
+| 30d | 2026-10-30 | 1 | 80 | 1 | 2 | 0 | 71 |
+| last60d | 2026-09-30 | 2 | 133 | 7 | 2 | 0 | 119 |
+| 90d | 2026-08-31 | 3 | 170 | 7 | 2 | 1 | 162 |
+| last180d | 2026-06-02 | 7 | 333 | 10 | 7 | 3 | 324 |
+| 360d | 2025-12-04 | 22 | 518 | 14 | 25 | 4 | 533 |
+| last720d | 2024-12-09 | 31 | 814 | 14 | 69 | 5 | 853 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for commitlint lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:28:26Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:19:37Z._
