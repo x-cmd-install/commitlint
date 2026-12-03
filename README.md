@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.3.0` (2026-11-28)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 18,856 · **Forks**: 989 · **Open issues**: 720 · **Contributors**: 311
+- **Stars**: 18,855 · **Forks**: 988 · **Open issues**: 720 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2910 · **Open PRs**: 17 · **Closed issues**: 663 · **Open issues**: 57 · **Commits**: 3658
+- **Releases**: 193 · **Merged PRs**: 2914 · **Open PRs**: 18 · **Closed issues**: 663 · **Open issues**: 57 · **Commits**: 3662
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 85 | 4 | 2 | 0 | 76 |
-| last60d | 2026-10-02 | 2 | 133 | 10 | 2 | 0 | 124 |
-| 90d | 2026-09-02 | 3 | 174 | 10 | 2 | 1 | 167 |
-| last180d | 2026-06-04 | 7 | 331 | 12 | 7 | 3 | 329 |
-| 360d | 2025-12-06 | 21 | 518 | 17 | 25 | 4 | 538 |
-| last720d | 2024-12-11 | 31 | 819 | 17 | 69 | 5 | 858 |
+| 30d | 2026-11-03 | 1 | 83 | 5 | 2 | 0 | 80 |
+| last60d | 2026-10-04 | 2 | 133 | 10 | 2 | 0 | 128 |
+| 90d | 2026-09-04 | 3 | 175 | 11 | 2 | 1 | 171 |
+| last180d | 2026-06-06 | 7 | 333 | 13 | 6 | 3 | 333 |
+| 360d | 2025-12-08 | 21 | 522 | 18 | 25 | 4 | 542 |
+| last720d | 2024-12-13 | 31 | 820 | 18 | 66 | 5 | 862 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for commitlint lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:24:45Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:40:34Z._
