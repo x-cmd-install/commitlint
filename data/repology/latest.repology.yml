@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: commitlint
   visiblename: commitlint
-  version: 21.2.4
+  version: 21.3.0
   origversion: null
   status: newest
   summary: Lint commit messages according to a commit convention
@@ -32,6 +32,17 @@
   srcname: commitlint
   visiblename: commitlint
   version: 20.5.3
+  origversion: null
+  status: outdated
+  summary: Lint your commit messages
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: commitlint
+  visiblename: commitlint
+  version: 21.0.0
   origversion: null
   status: outdated
   summary: Lint your commit messages
