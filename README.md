@@ -14,12 +14,12 @@ x install commitlint
 
 ## Code insight
 
-Total: **30,446** lines of code across **566** files in the top 5 languages.
+Total: **30,453** lines of code across **566** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 16,672 | 555 | 2,870 | 211 |
-| Yaml | 6,701 | 30 | 1,726 | 6 |
+| Yaml | 6,708 | 30 | 1,730 | 6 |
 | Json | 5,086 | 0 | 0 | 182 |
 | JavaScript | 1,981 | 102 | 254 | 165 |
 | Svg | 6 | 0 | 0 | 2 |
@@ -43,26 +43,35 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.3.0` (2026-11-28)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 18,860 · **Forks**: 988 · **Open issues**: 721 · **Contributors**: 311
+- **Stars**: 18,859 · **Forks**: 988 · **Open issues**: 721 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2925 · **Open PRs**: 14 · **Closed issues**: 664 · **Open issues**: 57 · **Commits**: 3673
+- **Releases**: 193 · **Merged PRs**: 2927 · **Open PRs**: 14 · **Closed issues**: 664 · **Open issues**: 57 · **Commits**: 3675
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 86 | 5 | 2 | 1 | 0 |
-| last60d | 2026-10-07 | 2 | 140 | 7 | 2 | 1 | 0 |
-| 90d | 2026-09-07 | 3 | 180 | 8 | 2 | 2 | 0 |
-| last180d | 2026-06-09 | 7 | 341 | 9 | 6 | 4 | 0 |
-| 360d | 2025-12-11 | 21 | 531 | 14 | 25 | 5 | 0 |
-| last720d | 2024-12-16 | 30 | 828 | 14 | 66 | 6 | 866 |
+| 30d | 2026-11-07 | 1 | 88 | 5 | 2 | 1 | 66 |
+| last60d | 2026-10-08 | 2 | 138 | 7 | 2 | 1 | 123 |
+| 90d | 2026-09-08 | 3 | 181 | 8 | 2 | 2 | 177 |
+| last180d | 2026-06-10 | 7 | 342 | 9 | 6 | 4 | 333 |
+| 360d | 2025-12-12 | 21 | 533 | 14 | 25 | 5 | 550 |
+| last720d | 2024-12-17 | 30 | 830 | 14 | 66 | 6 | 868 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/commitlint). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for commitlint lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:16:19Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:29:02Z._
