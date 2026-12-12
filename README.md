@@ -14,12 +14,12 @@ x install commitlint
 
 ## Code insight
 
-Total: **30,282** lines of code across **566** files in the top 5 languages.
+Total: **30,304** lines of code across **566** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 16,660 | 554 | 2,868 | 211 |
-| Yaml | 6,542 | 30 | 1,664 | 6 |
+| Yaml | 6,564 | 30 | 1,669 | 6 |
 | Json | 5,093 | 0 | 0 | 182 |
 | JavaScript | 1,981 | 102 | 254 | 165 |
 | Svg | 6 | 0 | 0 | 2 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.3.0` (2026-11-28)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2939 · **Open PRs**: 13 · **Closed issues**: 665 · **Open issues**: 56 · **Commits**: 3687
+- **Releases**: 193 · **Merged PRs**: 2942 · **Open PRs**: 13 · **Closed issues**: 665 · **Open issues**: 56 · **Commits**: 3690
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 72 | 4 | 2 | 0 | 78 |
-| last60d | 2026-10-12 | 2 | 143 | 6 | 3 | 0 | 135 |
-| 90d | 2026-09-12 | 3 | 191 | 7 | 3 | 1 | 189 |
-| last180d | 2026-06-14 | 7 | 345 | 8 | 7 | 3 | 345 |
-| 360d | 2025-12-16 | 21 | 540 | 13 | 26 | 4 | 562 |
-| last720d | 2024-12-21 | 30 | 839 | 13 | 67 | 5 | 876 |
+| 30d | 2026-11-12 | 1 | 73 | 4 | 2 | 0 | 81 |
+| last60d | 2026-10-13 | 2 | 140 | 6 | 3 | 0 | 138 |
+| 90d | 2026-09-13 | 3 | 192 | 7 | 3 | 1 | 192 |
+| last180d | 2026-06-15 | 7 | 344 | 8 | 7 | 3 | 348 |
+| 360d | 2025-12-17 | 21 | 543 | 13 | 25 | 4 | 565 |
+| last720d | 2024-12-22 | 30 | 842 | 13 | 67 | 5 | 879 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for commitlint lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:58:57Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:23:28Z._
