@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.3.0` (2026-11-28)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 
 ## Popularity
 
@@ -51,18 +51,27 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2942 · **Open PRs**: 13 · **Closed issues**: 665 · **Open issues**: 56 · **Commits**: 3690
+- **Releases**: 193 · **Merged PRs**: 2943 · **Open PRs**: 13 · **Closed issues**: 665 · **Open issues**: 56 · **Commits**: 3691
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 73 | 4 | 2 | 0 | 81 |
-| last60d | 2026-10-13 | 2 | 140 | 6 | 3 | 0 | 138 |
-| 90d | 2026-09-13 | 3 | 192 | 7 | 3 | 1 | 192 |
-| last180d | 2026-06-15 | 7 | 344 | 8 | 7 | 3 | 348 |
-| 360d | 2025-12-17 | 21 | 543 | 13 | 25 | 4 | 565 |
-| last720d | 2024-12-22 | 30 | 842 | 13 | 67 | 5 | 879 |
+| 30d | 2026-11-13 | 1 | 72 | 4 | 2 | 0 | 70 |
+| last60d | 2026-10-14 | 2 | 140 | 6 | 3 | 0 | 129 |
+| 90d | 2026-09-14 | 3 | 192 | 7 | 3 | 1 | 180 |
+| last180d | 2026-06-16 | 7 | 342 | 8 | 7 | 3 | 338 |
+| 360d | 2025-12-18 | 21 | 544 | 13 | 25 | 4 | 565 |
+| last720d | 2024-12-23 | 30 | 842 | 13 | 67 | 5 | 880 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/commitlint). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for commitlint lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:23:28Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:56:52Z._
