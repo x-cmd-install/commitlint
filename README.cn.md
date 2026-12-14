@@ -26,11 +26,11 @@ x install commitlint
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.3 / 10**
+总评分: **5.8 / 10**
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
 
@@ -43,35 +43,26 @@ x install commitlint
 ## 发布
 
 - **最新版本**: `v21.3.0` (2026-11-28)
-- **最近提交**: 2026-12-13
+- **最近提交**: 2026-12-14
 
 ## 流行度
 
-- **Star**: 18,865 · **Fork**: 991 · **开放 issue**: 721 · **贡献者**: 311
+- **Star**: 18,867 · **Fork**: 992 · **开放 issue**: 721 · **贡献者**: 311
 
 ## 累计统计
 
-- **发布数**: 193 · **已合并 PR**: 2943 · **开放 PR**: 13 · **已关闭 issue**: 665 · **开放 issue**: 56 · **提交数**: 3691
+- **发布数**: 193 · **已合并 PR**: 2944 · **开放 PR**: 14 · **已关闭 issue**: 665 · **开放 issue**: 56 · **提交数**: 3692
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 72 | 4 | 2 | 0 | 70 |
-| last60d | 2026-10-14 | 2 | 140 | 6 | 3 | 0 | 129 |
-| 90d | 2026-09-14 | 3 | 192 | 7 | 3 | 1 | 180 |
-| last180d | 2026-06-16 | 7 | 342 | 8 | 7 | 3 | 338 |
-| 360d | 2025-12-18 | 21 | 544 | 13 | 25 | 4 | 565 |
-| last720d | 2024-12-23 | 30 | 842 | 13 | 67 | 5 | 880 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/commitlint) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `21.3.0` | ✅ latest |
-| Nix unstable | `21.0.0` | ⚠️ outdated |
+| 30d | 2026-11-14 | 1 | 72 | 5 | 2 | 0 | 71 |
+| last60d | 2026-10-15 | 2 | 139 | 7 | 3 | 0 | 130 |
+| 90d | 2026-09-15 | 3 | 193 | 8 | 3 | 1 | 181 |
+| last180d | 2026-06-17 | 7 | 343 | 9 | 7 | 3 | 339 |
+| 360d | 2025-12-19 | 21 | 545 | 14 | 25 | 4 | 566 |
+| last720d | 2024-12-24 | 30 | 843 | 14 | 67 | 5 | 881 |
 
 ## 改进这些数据
 
@@ -82,4 +73,4 @@ commitlint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:56:52Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:23:51Z._
