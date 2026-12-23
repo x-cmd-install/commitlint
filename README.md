@@ -26,13 +26,13 @@ Total: **30,312** lines of code across **566** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.8 / 10**
+Overall score: **6.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -47,22 +47,31 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,876 · **Forks**: 995 · **Open issues**: 721 · **Contributors**: 311
+- **Stars**: 18,878 · **Forks**: 995 · **Open issues**: 721 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2957 · **Open PRs**: 14 · **Closed issues**: 665 · **Open issues**: 56 · **Commits**: 3705
+- **Releases**: 193 · **Merged PRs**: 2957 · **Open PRs**: 17 · **Closed issues**: 665 · **Open issues**: 56 · **Commits**: 3705
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 71 | 5 | 1 | 0 | 63 |
-| last60d | 2026-10-23 | 1 | 142 | 5 | 3 | 0 | 135 |
-| 90d | 2026-09-23 | 2 | 194 | 8 | 3 | 0 | 186 |
-| last180d | 2026-06-25 | 6 | 342 | 9 | 7 | 3 | 340 |
-| 360d | 2025-12-27 | 21 | 558 | 14 | 25 | 3 | 579 |
-| last720d | 2025-01-01 | 30 | 849 | 14 | 65 | 5 | 889 |
+| 30d | 2026-11-23 | 1 | 65 | 8 | 1 | 0 | 63 |
+| last60d | 2026-10-24 | 1 | 140 | 8 | 3 | 0 | 135 |
+| 90d | 2026-09-24 | 2 | 193 | 11 | 3 | 0 | 186 |
+| last180d | 2026-06-26 | 6 | 340 | 12 | 7 | 3 | 340 |
+| 360d | 2025-12-28 | 21 | 558 | 17 | 25 | 3 | 579 |
+| last720d | 2025-01-02 | 30 | 847 | 17 | 64 | 5 | 889 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/commitlint). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for commitlint lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:24:04Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:45:36Z._

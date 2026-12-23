@@ -26,13 +26,13 @@ x install commitlint
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.8 / 10**
+总评分: **6.2 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -47,22 +47,31 @@ x install commitlint
 
 ## 流行度
 
-- **Star**: 18,876 · **Fork**: 995 · **开放 issue**: 721 · **贡献者**: 311
+- **Star**: 18,878 · **Fork**: 995 · **开放 issue**: 721 · **贡献者**: 311
 
 ## 累计统计
 
-- **发布数**: 193 · **已合并 PR**: 2957 · **开放 PR**: 14 · **已关闭 issue**: 665 · **开放 issue**: 56 · **提交数**: 3705
+- **发布数**: 193 · **已合并 PR**: 2957 · **开放 PR**: 17 · **已关闭 issue**: 665 · **开放 issue**: 56 · **提交数**: 3705
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 71 | 5 | 1 | 0 | 63 |
-| last60d | 2026-10-23 | 1 | 142 | 5 | 3 | 0 | 135 |
-| 90d | 2026-09-23 | 2 | 194 | 8 | 3 | 0 | 186 |
-| last180d | 2026-06-25 | 6 | 342 | 9 | 7 | 3 | 340 |
-| 360d | 2025-12-27 | 21 | 558 | 14 | 25 | 3 | 579 |
-| last720d | 2025-01-01 | 30 | 849 | 14 | 65 | 5 | 889 |
+| 30d | 2026-11-23 | 1 | 65 | 8 | 1 | 0 | 63 |
+| last60d | 2026-10-24 | 1 | 140 | 8 | 3 | 0 | 135 |
+| 90d | 2026-09-24 | 2 | 193 | 11 | 3 | 0 | 186 |
+| last180d | 2026-06-26 | 6 | 340 | 12 | 7 | 3 | 340 |
+| 360d | 2025-12-28 | 21 | 558 | 17 | 25 | 3 | 579 |
+| last720d | 2025-01-02 | 30 | 847 | 17 | 64 | 5 | 889 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/commitlint) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `21.3.0` | ✅ latest |
+| Nix unstable | `21.0.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -73,4 +82,4 @@ commitlint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:24:04Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:45:37Z._
