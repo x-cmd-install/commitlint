@@ -14,11 +14,11 @@ x install commitlint
 
 ## Code insight
 
-Total: **31,058** lines of code across **566** files in the top 5 languages.
+Total: **31,344** lines of code across **566** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 16,843 | 556 | 2,897 | 211 |
+| TypeScript | 17,129 | 556 | 2,931 | 211 |
 | Yaml | 7,054 | 31 | 1,765 | 6 |
 | Json | 5,105 | 0 | 0 | 182 |
 | JavaScript | 2,050 | 109 | 261 | 165 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.3.0` (2026-11-28)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 18,885 · **Forks**: 997 · **Open issues**: 721 · **Contributors**: 313
+- **Stars**: 18,887 · **Forks**: 997 · **Open issues**: 721 · **Contributors**: 313
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2984 · **Open PRs**: 14 · **Closed issues**: 666 · **Open issues**: 55 · **Commits**: 3732
+- **Releases**: 193 · **Merged PRs**: 2986 · **Open PRs**: 14 · **Closed issues**: 667 · **Open issues**: 54 · **Commits**: 3734
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 76 | 6 | 1 | 0 | 0 |
-| last60d | 2026-10-30 | 1 | 158 | 6 | 3 | 0 | 0 |
-| 90d | 2026-09-30 | 2 | 212 | 9 | 3 | 0 | 0 |
-| last180d | 2026-07-02 | 5 | 363 | 10 | 6 | 3 | 0 |
-| 360d | 2026-01-03 | 20 | 585 | 14 | 25 | 3 | 0 |
-| last720d | 2025-01-08 | 29 | 869 | 14 | 64 | 5 | 907 |
+| 30d | 2026-11-30 | 0 | 76 | 5 | 1 | 0 | 65 |
+| last60d | 2026-10-31 | 1 | 160 | 6 | 3 | 0 | 155 |
+| 90d | 2026-10-01 | 2 | 210 | 9 | 3 | 0 | 203 |
+| last180d | 2026-07-03 | 5 | 361 | 10 | 6 | 2 | 353 |
+| 360d | 2026-01-04 | 20 | 587 | 14 | 25 | 3 | 607 |
+| last720d | 2025-01-09 | 29 | 871 | 14 | 64 | 5 | 908 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for commitlint lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:04:05Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:21:36Z._
