@@ -43,35 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.3.0` (2026-11-28)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 18,888 · **Forks**: 998 · **Open issues**: 721 · **Contributors**: 314
+- **Stars**: 18,889 · **Forks**: 998 · **Open issues**: 721 · **Contributors**: 314
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2989 · **Open PRs**: 12 · **Closed issues**: 668 · **Open issues**: 53 · **Commits**: 3737
+- **Releases**: 193 · **Merged PRs**: 2991 · **Open PRs**: 11 · **Closed issues**: 669 · **Open issues**: 52 · **Commits**: 3739
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 75 | 3 | 1 | 0 | 68 |
-| last60d | 2026-11-01 | 1 | 162 | 5 | 3 | 0 | 158 |
-| 90d | 2026-10-02 | 2 | 211 | 8 | 3 | 0 | 206 |
-| last180d | 2026-07-04 | 5 | 361 | 8 | 7 | 1 | 356 |
-| 360d | 2026-01-05 | 20 | 590 | 12 | 26 | 2 | 610 |
-| last720d | 2025-01-10 | 29 | 871 | 12 | 65 | 4 | 910 |
-
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/commitlint). **1** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `21.3.0` | ✅ latest |
-| Nix unstable | `21.0.0` | ⚠️ outdated |
+| 30d | 2026-12-02 | 0 | 71 | 1 | 1 | 0 | 70 |
+| last60d | 2026-11-02 | 1 | 159 | 4 | 3 | 0 | 160 |
+| 90d | 2026-10-03 | 2 | 211 | 6 | 3 | 0 | 208 |
+| last180d | 2026-07-05 | 5 | 359 | 7 | 7 | 1 | 358 |
+| 360d | 2026-01-06 | 20 | 592 | 11 | 26 | 2 | 612 |
+| last720d | 2025-01-11 | 29 | 873 | 11 | 65 | 4 | 911 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for commitlint lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:37:42Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:56Z._
