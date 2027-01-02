@@ -7,7 +7,7 @@ about:
   latestVersion: "v21.3.0"
   latestRelease: "v21.3.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:44:29Z
+  collectedAt: 2027-01-02T07:14:11Z
 timeline:
   created: 2016-02-12
   lastCommit: 2026-12-31
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-28
   lastPrerelease: 
 popularity:
-  star: 18889
+  star: 18887
   watcher: 61
   fork: 998
   release: 193
   contributor: 314
-  pullRequest: 4537
+  pullRequest: 4538
   issue: 721
 language:
   TypeScript: 637125
@@ -28,63 +28,63 @@ language:
 totalBytes: 701275
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 71
+    mergedPR: 66
     openPR: 1
     closedIssue: 1
     openIssue: 0
     commit: 70
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
-    mergedPR: 159
-    openPR: 4
+    mergedPR: 158
+    openPR: 5
     closedIssue: 3
     openIssue: 0
     commit: 160
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
-    mergedPR: 211
-    openPR: 6
+    mergedPR: 209
+    openPR: 7
     closedIssue: 3
     openIssue: 0
     commit: 208
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 5
-    mergedPR: 359
-    openPR: 7
-    closedIssue: 7
+    mergedPR: 357
+    openPR: 8
+    closedIssue: 5
     openIssue: 1
     commit: 358
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 20
-    mergedPR: 592
-    openPR: 11
+    mergedPR: 591
+    openPR: 12
     closedIssue: 26
     openIssue: 2
     commit: 612
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 29
-    mergedPR: 873
-    openPR: 11
+    mergedPR: 872
+    openPR: 12
     closedIssue: 65
     openIssue: 4
-    commit: 911
+    commit: 909
 total:
   release: 193
   mergedPR: 2991
-  openPR: 11
+  openPR: 12
   closedIssue: 669
   openIssue: 52
   commit: 3739
 ---
 path: /home/runner/.x-repo/github.com/conventional-changelog/commitlint
-collectedAt: 2027-01-01T07:44:35Z
+collectedAt: 2027-01-02T07:14:16Z
 loc:
   TypeScript:
     code: 17129
